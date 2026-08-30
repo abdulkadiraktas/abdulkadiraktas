@@ -56,11 +56,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [qadr_rc](https://www.youtube.com/watch?v=O2j1FtaK2v4)
 - [qadr ui crafting](https://www.youtube.com/watch?v=wZye0tHprww)
 - [qadr ingame tebex shop](https://www.youtube.com/watch?v=kvYhM6gxVXM)
 - [qadr ui satchel - WIP](https://www.youtube.com/watch?v=1EXQP0j5F0c)
 - [qadr poster creator - free](https://www.youtube.com/watch?v=U6K7FOpY-A4)
-- [qadr ui pass](https://www.youtube.com/watch?v=Zp8LqbCXGWg)
 <!-- YOUTUBE:END -->
 
 <!--START_SECTION:activity-->
