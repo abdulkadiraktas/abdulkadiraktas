@@ -1,9 +1,13 @@
 name: Latest YouTube Videos
+
 on:
   schedule:
-    # Runs every hour
-    - cron: '0 * * * *'
+    # Runs 3 times daily, off the top of the hour and outside YouTube RSS 503 windows (02:00-07:30 UTC)
+    - cron: '17 10,16,22 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   update-readme-with-youtube:
@@ -11,7 +15,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "YOUTUBE"
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCBjZfeaYXWpT_vOxheQZ86A"
+          retry_count: 3
+          retry_wait_time: 30
